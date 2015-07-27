@@ -1,0 +1,4 @@
+BBCoreData contains classes and categories that extend the CoreData framework.
+
+- [NSManagedObjectContext+BBCoreDataExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBCoreData/NSManagedObjectContext%2BBBCoreDataExtensions.h), provides methods to save recursively, fetch specific entities, fetch the count of specific entities and fetch property dictionaries of specific entities
+- [NSManagedObjectContext+BBCoreDataImportExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBCoreData/NSManagedObjectContext%2BBBCoreDataImportExtensions.h), provides methods to import JSON into a managed object context on a background thread
