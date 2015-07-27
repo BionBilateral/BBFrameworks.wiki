@@ -3,3 +3,4 @@ Welcome to the BBFrameworks wiki! Follow the links below for more info on a part
 - [BBFrameworks](https://github.com/BionBilateral/BBFrameworks/wiki/BBrameworks)
 - [BBFoundation](https://github.com/BionBilateral/BBFrameworks/wiki/BBFoundation)
 - [BBBlocks](https://github.com/BionBilateral/BBFrameworks/wiki/BBBlocks)
+- [BBCoreData](https://github.com/BionBilateral/BBFrameworks/wiki/BBCoreData)
