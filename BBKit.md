@@ -12,3 +12,15 @@ BBKit contains classes and categories that extend the UIKit and AppKit framework
 - [UIImage+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/iOS/UIImage%2BBBKitExtensions.h), provides methods to resize, tint, render with color, and blur images as well as check them for alpha
 - [UIView+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/iOS/UIView%2BBBKitExtensions.h), provides methods to retrieve a recursive array of all subviews for a view
 - [UIViewController+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/iOS/UIViewController%2BBBKitExtensions.h), provides methods to obtain the correct view controller for presentation
+
+### OSX
+- [NSAlert+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/OSX/NSAlert%2BBBKitExtensions.h), provides methods to create a `NSAlert` instance from the provided `NSError` instance
+- [NSColor+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/OSX/NSColor%2BBBKitExtensions.h), provides methods to create `NSColor` instances from hexadecimal strings and create random RGB and RGBA colors
+- [NSImage+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/OSX/NSImage%2BBBKitExtensions.h), provides methods to resize, tint, render with color, and blur images as well as check for alpha
+
+### Shared
+- [BBBadgeView.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/BBBadgeView.h), a `UIView`/`NSView` subclass that draws a badge, similar to Mail.app unread count
+- [BBGradientView.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/BBGradientView.h), a `UIView`/`NSView` wrapper around `CAGradientLayer`
+- [BBKitColorMacros.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/BBKitColorMacros.h), provides macros to quickly create RGB, RGBA, HSB, HSBA, W, WA, and hexadecimal colors
+- [BBView.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/BBView.h), a `UIView`/`NSView` subclass that can draw borders and background color with configurable border width and color
+- [NSURL+BBKitExtensions.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBKit/NSURL%2BBBKitExtensions.h), provides methods to access values tied to various `NSURL` resource keys
