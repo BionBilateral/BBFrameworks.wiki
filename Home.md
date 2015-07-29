@@ -7,3 +7,4 @@ Welcome to the BBFrameworks wiki! Follow the links below for more info on a part
 - [BBKit](https://github.com/BionBilateral/BBFrameworks/wiki/BBKit)
 - [BBReactiveKit](https://github.com/BionBilateral/BBFrameworks/wiki/BBReactiveKit)
 - [BBThumbnail](https://github.com/BionBilateral/BBFrameworks/wiki/BBThumbnail)
+- [BBAddressBook](https://github.com/BionBilateral/BBFrameworks/wiki/BBAddressBook)
