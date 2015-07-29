@@ -10,3 +10,4 @@ Welcome to the BBFrameworks wiki! Follow the links below for more info on a part
 - [BBReactiveThumbnail](https://github.com/BionBilateral/BBFrameworks/wiki/BBReactiveThumbnail)
 - [BBAddressBook](https://github.com/BionBilateral/BBFrameworks/wiki/BBAddressBook)
 - [BBToken](https://github.com/BionBilateral/BBFrameworks/wiki/BBToken)
+- [BBTooltip](https://github.com/BionBilateral/BBFrameworks/wiki/BBTooltip)
