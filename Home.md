@@ -6,3 +6,4 @@ Welcome to the BBFrameworks wiki! Follow the links below for more info on a part
 - [BBCoreData](https://github.com/BionBilateral/BBFrameworks/wiki/BBCoreData)
 - [BBKit](https://github.com/BionBilateral/BBFrameworks/wiki/BBKit)
 - [BBReactiveKit](https://github.com/BionBilateral/BBFrameworks/wiki/BBReactiveKit)
+- [BBThumbnail](https://github.com/BionBilateral/BBFrameworks/wiki/BBThumbnail)
