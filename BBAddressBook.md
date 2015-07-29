@@ -1,0 +1,5 @@
+BBAddressBook is a library that wraps the AddressBook framework and provides access to the underlying people and groups. Each BBAddressBookManager instance manages a ABAddressBookRef and returns BBAddressBookPerson and BBAddressBookGroup instances to represent the people and groups owned by the managed instance.
+
+- [BBAddressBookManager.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBAddressBook/BBAddressBookManager.h), manages a ABAddressBookRef and provides access to the owned people and groups
+- [BBAddressBookGroup.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBAddressBook/BBAddressBookGroup.h), wraps a ABRecordRef that represents a address book group
+- [BBAddressBookPerson.h](https://github.com/BionBilateral/BBFrameworks/blob/master/BBFrameworks/BBAddressBook/BBAddressBookPerson.h), wraps a ABRecordRef that represents a address book person
