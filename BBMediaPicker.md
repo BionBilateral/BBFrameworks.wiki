@@ -1,0 +1,1 @@
+BBMediaPicker serves the same purpose as UIImagePickerController for browsing a user's media.
