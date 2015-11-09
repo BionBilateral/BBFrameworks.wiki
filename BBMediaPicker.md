@@ -1,4 +1,4 @@
-BBMediaPicker serves the same purpose as UIImagePickerController for browsing a user's media. The media picker needs to be presented within a `UINavigationController` and does not dismiss itself in response to user interaction. The client is responsible for presentation and dismissal through the delegate methods.
+`BBMediaPickerViewController` serves the same purpose as `UIImagePickerController` for browsing a user's media. The media picker needs to be presented within a `UINavigationController` and does not dismiss itself in response to user interaction. The client is responsible for presentation and dismissal through the delegate methods.
 
 ```objc
 #import <BBFrameworks/BBMediaPicker.h>
